@@ -1,0 +1,20 @@
+[
+  {
+    "guid": "86f1102a-2124-4141-9864-d83de2288a58",
+    "name": "Letterboxd Link",
+    "description": "Adds a Letterboxd link to the external links of movie pages, from their TMDb or IMDb id. No API key needed.",
+    "overview": "Letterboxd link on movie pages",
+    "owner": "Oreo81",
+    "category": "Metadata",
+    "versions": [
+      {
+        "version": "1.0.0.0",
+        "changelog": "First release.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/Oreo81/jellyfin-plugin-letterboxd-link/releases/download/v1.0.0.0/letterboxd-link_1.0.0.0.zip",
+        "checksum": "f84ab90b6faee8141bbb3ec3347642fd",
+        "timestamp": "2026-12-29T17:22:59Z"
+      }
+    ]
+  }
+]
