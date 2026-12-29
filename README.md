@@ -5,8 +5,10 @@ movie page, next to IMDb and TheMovieDb.
 
 No API key and no account: Letterboxd sends `https://letterboxd.com/tmdb/<id>/` and
 `https://letterboxd.com/imdb/<id>/` to the page of that film, so the ids Jellyfin already has
-are enough. The TMDb id is used first, the IMDb id when there is no TMDb id. Series get no
-link, Letterboxd only lists films.
+are enough. The TMDb id is used first, the IMDb id when there is no TMDb id.
+
+Series get a **Serializd** link instead (Letterboxd only lists films):
+`https://www.serializd.com/show/<tmdb id>`.
 
 ## Install
 

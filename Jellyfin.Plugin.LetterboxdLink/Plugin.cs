@@ -30,5 +30,5 @@ public class Plugin : BasePlugin<BasePluginConfiguration>
 
     /// <inheritdoc />
     public override string Description
-        => "Adds a Letterboxd link to the external links of movie pages, from their TMDb or IMDb id. No API key needed.";
+        => "Adds a Letterboxd link to movie pages and a Serializd link to series pages, from their TMDb (or IMDb) id. No API key needed.";
 }
