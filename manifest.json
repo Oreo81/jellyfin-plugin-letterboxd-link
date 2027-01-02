@@ -23,6 +23,7 @@
         "checksum": "f84ab90b6faee8141bbb3ec3347642fd",
         "timestamp": "2026-12-29T17:22:59Z"
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/Oreo81/jellyfin-plugin-letterboxd-link/main/images/icon.png"
   }
 ]

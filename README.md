@@ -1,5 +1,7 @@
 # Letterboxd Link for Jellyfin
 
+<p align="center"><img src="images/icon.png" alt="" width="480"></p>
+
 A Jellyfin **10.11** plugin that adds a **Letterboxd** link to the external links of every
 movie page, next to IMDb and TheMovieDb.
 

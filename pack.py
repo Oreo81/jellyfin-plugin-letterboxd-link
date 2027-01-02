@@ -52,6 +52,7 @@ entry = {
     "checksum": checksum,
     "timestamp": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
 }
+manifest[0]["imageUrl"] = f"https://raw.githubusercontent.com/{OWNER}/{REPO}/main/images/icon.png"
 manifest[0]["versions"] = [entry] + [v for v in manifest[0]["versions"] if v["version"] != VERSION]
 manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
 print(zip_path, checksum)
